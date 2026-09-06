@@ -47,10 +47,27 @@ on.*
 - **Benchmark** — fixed-interval capture vs naive pixel diff vs this detector,
   on fixtures with construction-exact ground truth: [bench/](bench/README.md).
 
+## What it is best on
+
+**Lecture recordings and Zoom-style call recordings** — anything where a slide
+holds still while something small moves on top of it. That is the case this
+detector is tuned for: the webcam bubble, the presenter tile, and the cursor are
+motion that must not count as a new slide, so a region that never stops moving
+is dropped from the comparison. A 60-minute recorded class with 50-plus slides
+is the shape it was built and benchmarked against.
+
+It is weakest where nothing holds still long enough to compare: handheld
+footage, gameplay, film, and whiteboard sessions where the "slide" arrives one
+pen stroke at a time. Those are a different problem, not a threshold you can
+tune your way out of.
+
 ## When to use it
 
-- Extract slides from lecture recordings, webinars, and conference talks.
-- Detect presentation changes in screen recordings or meeting recordings.
+- Extract slides from a lecture, lab, or class recording — the main case.
+- Recover the deck from a Zoom, Teams, or Google Meet recording where someone
+  shared their screen.
+- Detect presentation changes in webinars, conference talks, and screen
+  recordings.
 - Build a video-to-PowerPoint, video-to-PDF, or video-to-Google-Slides pipeline.
 - Find scene changes without sending private videos to an AI or cloud API.
 
