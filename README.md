@@ -18,9 +18,10 @@ binary you already have or install once — it never becomes an npm dependency,
 and the library stays dependency-free.
 
 This is the open core of **[Video2Any](https://video2any.com)** — a tool that
-turns videos, screen recordings, and meeting recordings into editable
-PowerPoint decks, PDFs, and subtitles, entirely in your browser (your files
-never leave your machine).
+turns lectures, screen recordings, and meeting recordings into editable
+PowerPoint decks, PDFs, and notes with a transcript. The slides are found in
+your browser and the video is never uploaded. Notes send the audio and page
+images, and Fully editable PowerPoint sends the pages you pick.
 
 ![Six slides recovered from a 17-minute FOSDEM talk. A webcam bubble sits in
 the corner of every one of them and none of the six is a picture of it: a
@@ -245,7 +246,7 @@ are related but different tasks.
 
 ## Related resources
 
-- [Awesome Video to Slides](https://github.com/larry-xue/awesome-video-to-slides) - Curated tools and libraries for converting videos, lectures, webinars, and screen recordings into slides, PowerPoint, PDFs, and notes.
+- [Awesome Video to Slides](https://github.com/itsyujay/awesome-video-to-slides) - Curated tools and libraries for converting videos, lectures, webinars, and screen recordings into slides, PowerPoint, PDFs, and notes.
 
 ## API
 
@@ -344,10 +345,14 @@ around it:
 - **Decode and sampling in the browser** — the CLI covers this with `ffmpeg`,
   which means a local binary and a temp-file round trip. The product does it
   with WebCodecs and a smarter seek strategy, so nothing leaves the page.
-- **Export** to `.pptx`, PDF, image frames, and `.srt` subtitles — all in the
-  browser.
+- **Export** to editable `.pptx`, PDF, and images in the browser. A paid export,
+  Fully editable PowerPoint, runs online and makes the text, pictures, icons,
+  and shapes separate objects.
+- **Notes** written from the talk and laid out to fit it, plus a summary, a
+  quiz, a mind map, and the transcript (`.txt`, `.srt`). These run online.
 
-If you want the finished product, it's free at **<https://video2any.com>**.
+The finished product is at **<https://video2any.com>**. The first 30 minutes of
+each video are free.
 
 ## License
 

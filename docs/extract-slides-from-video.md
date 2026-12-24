@@ -53,5 +53,5 @@ files, crop images, remove duplicates across the whole video, or generate
 subtitles.
 
 For the finished browser product, use [Video2Any](https://video2any.com). It
-extracts slides from videos and exports PowerPoint, PDF, image frames, and
-subtitles without uploading your files.
+extracts the slides without uploading the video and exports editable PowerPoint,
+PDF, and images. It can also write notes and a transcript, which run online.

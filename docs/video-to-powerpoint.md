@@ -45,5 +45,6 @@ to `.pptx`.
 ## Finished browser converter
 
 [Video2Any](https://video2any.com) builds the full product around this idea. It
-turns videos, screen recordings, webinars, lectures, and meeting recordings into
-editable PowerPoint decks, PDFs, image frames, and subtitles in the browser.
+turns screen recordings, webinars, lectures, and meeting recordings into editable
+PowerPoint decks, PDFs, and images in the browser. Notes and transcripts are
+written online when you ask for them.

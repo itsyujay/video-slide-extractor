@@ -45,5 +45,5 @@ If your recordings have heavy animations, lower the sampling frequency or raise
 ## Need exports too?
 
 This package gives you the detection core. [Video2Any](https://video2any.com)
-adds browser export to PowerPoint, PDF, image frames, and subtitles while keeping
-the recording on your device.
+adds export to editable PowerPoint, PDF, and images, and the recording stays on
+your device. Notes and transcripts are optional and send the audio.

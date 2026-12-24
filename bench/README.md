@@ -44,7 +44,7 @@ extracted stills** — hard cuts at known times — not on the original lecture
 recording. Real recordings add crossfades, camera motion, and in-slide builds;
 see the failure-class list in [docs/evaluation.md](../docs/evaluation.md) and
 the (separate, manually-labeled) product benchmark protocol in
-[awesome-video-to-slides](https://github.com/larry-xue/awesome-video-to-slides).
+[awesome-video-to-slides](https://github.com/itsyujay/awesome-video-to-slides).
 
 ## Protocol
 
